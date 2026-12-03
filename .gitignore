@@ -36,11 +36,16 @@ yarn-error.log*
 .env
 .env*.local
 
+# prisma generated client
+/generated/prisma
+
 # vercel
 .vercel
 
 # typescript
 *.tsbuildinfo
 
-# idea files
+# editor / IDE files
 .idea
+.vscode/*
+!.vscode/settings.json
